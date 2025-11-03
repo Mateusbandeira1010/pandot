@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Animated Overcharged" nameDescription="a animated overcharged" race="undead" experience="22000" speed="420">
+	<health now="13000" max="13000"/>
+	<look type="290" corpse="8966"/>
+	<targetchange interval="5000" chance="8"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-200"/>
+		<attack name="ice" interval="1000" chance="15" range="7" min="-100" max="-200">
+			<attribute key="shootEffect" value="ice"/>
+		</attack>
+			<attack name="ice" interval="1000" chance="10" range="7" min="-200" max="-780">
+			<attribute key="shootEffect" value="smallice"/>
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack>
+		<attack name="ice" interval="1000" chance="10" length="3" spread="2" min="-200" max="-275">
+			<attribute key="areaEffect" value="iceattack"/>
+		</attack>
+		<attack name="ice" interval="1000" chance="12" range="7" radius="3" min="-230" max="-680">
+			<attribute key="shootEffect" value="smallice"/>
+			<attribute key="areaEffect" value="icetornado"/>
+		</attack>
+	</attacks>
+	<defenses armor="79" defense="40"/>
+	<elements>
+		<element firePercent="-18"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity ice="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="2148" countmax="100" chance="100000" /><!-- gold coin -->
+		<item id="2152" countmax="5" chance="100000" /><!-- platinum coin -->
+		<item id="2147" countmax="3" chance="9600" /><!-- small ruby -->
+		<item id="2149" chance="14000" /><!-- small emerald -->
+		<item id="2150" countmax="3" chance="17000" /><!-- small amethyst -->
+		<item id="1987" chance="100000"><!-- bag -->
+			<inside>
+		<item id="10582" countmax="5" chance="3000"/><!-- clusted -->	
+			</inside>
+		</item>
+	</loot>
+</monster>

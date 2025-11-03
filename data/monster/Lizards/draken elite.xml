@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Draken Elite" nameDescription="a draken elite" race="blood" experience="4200" speed="250">
+	<health now="5550" max="5550" />
+	<look type="362" corpse="12609" />
+	<targetchange interval="5000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-354" />
+		<attack name="fire" interval="2000" chance="10" length="4" spread="3" min="-240" max="-550">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="fire" interval="2000" chance="15" range="7" target="1" min="-200" max="-300">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="earth" interval="2000" chance="15" target="1" radius="4" min="-280" max="-410">
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="monster soulfire" interval="2000" chance="10" />
+		<attack name="poisoncondition" interval="2000" chance="10" range="7" target="1" min="-250" max="-320">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="45">
+		<defense name="healing" interval="2000" chance="15" min="510" max="600">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="30" />
+		<element deathPercent="30" />
+		<element energyPercent="40" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+		<immunity earth="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="For ze emperor!" />
+		<voice sentence="You will die zhouzandz deazhz!" />
+	</voices>
+	 <loot>
+    <item id="2148" countmax="100" chance1="100000"/> <!-- gold coins -->
+    <item id="2152" countmax="3" chance1="33333"/> <!-- Plat -->
+    <item id="2514" chance="1900"/> <!-- mastermind shield -->
+    <item id="2472" chance="200"/> <!-- magic plate armor -->
+    <item id="2795" countmax="6" chance1="7500"/> <!-- Fire Mushroom -->
+    <item id="5906" countmax="1" chance="2000"/> <!-- demon dust -->
+    <item id="5954" countmax="1" chance="2345"/> <!-- demon horn -->
+    <item id="2164" chance="100"/> <!-- might ring -->
+    <item id="2176" chance="3500"/> <!-- orb -->
+    <item id="1982" chance="1300"/> <!-- purple tome -->
+    <item id="2165" chance="2300"/> <!-- stealth ring -->
+    <item id="7591" chance="4500"/> <!-- GHP -->
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2393" chance="3800"/> <!-- giant sword -->
+        <item id="2432" chance="3800"/> <!-- fire axe -->
+        <item id="2396" chance="2600"/> <!-- ice rapier -->
+        <item id="2179" chance="1100"/> <!-- golden ring -->
+        <item id="2795" countmax="6" chance1="13000"/> <!-- fire mushroom -->
+        <item id="2678" countmax="3" chance1="10000"/> <!-- coconut -->
+        <item id="2148" countmax="100" chance1="100000"/> <!-- gold coin -->
+        <item id="2158" countmax="4" chance1="5500"/>
+        <item id="2462" chance="3200"/> <!-- devil helmet -->
+        <item id="2149" countmax="3" chance1="11000"/>
+        <item id="2171" chance="2200"/> <!-- platinum amulet -->
+        <item id="2387" chance="32000"/> <!-- double axe -->
+        <item id="2470" chance="1350"/> <!-- golden legs -->
+        <item id="7382" chance="300"/> <!-- Demonrage Sword -->
+        <item id="7393" chance="1700"/> <!-- Demon Trophy -->
+        <item id="2520" chance="3100"/> <!-- demon shield -->
+        <item id="2418" chance="1500"/> <!-- golden sickle -->
+        <item id="2377" chance="6666"/> <!-- two-handed sword -->
+      </inside>
+    </item>
+  </loot>
+</monster>

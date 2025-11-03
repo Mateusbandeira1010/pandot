@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Donate Ice Golem" nameDescription="an donate ice golem" race="undead" experience="295" speed="195" manacost="0">
+	<health now="8200" max="8200"/>
+	<look type="261" corpse="7282"/>
+	<targetchange interval="2000" chance="5"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="50"/>
+		<flag lightlevel="0"/>
+		<flag lightcolor="0"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="100" attack="40"/>
+		<attack name="speed" interval="1000" chance="13" length="8" spread="0" speedchange="-800" duration="20000">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="physical" interval="1000" chance="15" range="7" min="-0" max="-85">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+		<attack name="melee" interval="2000" chance="15" range="7" radius="3" target="0" min="-10" max="-80">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="26"/>
+	<elements>
+		<element icePercent="100"/>
+		<element firePercent="100"/>
+		<element deathPercent="100"/>
+		<element holyPercent="100"/>
+		<element physicalPercent="40"/>
+		<element energyPercent="-20"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="Chrr."/>
+	</voices>
+	<loot>
+		<item id="2152" countmax="50" chance="23000"/><!-- gold coin -->
+		<item id="2672" countmax="5" chance="11500"/><!-- dragon ham -->
+		<item id="2547" countmax="6" chance="4100"/><!-- power bolt -->
+		<item id="1976" chance="9500"/><!-- gemmed book -->
+		<item id="7441" chance="5500"/><!-- ice cube -->
+		<item id="2167" chance="5500"/><!-- energy ring -->
+		<item id="2033" chance="3000"/><!-- golden mug -->
+		<item id="7290" chance="500"/><!-- shard -->
+		<item id="2177" chance="400"/><!-- life crystal -->
+		<item id="2492" chance="7000"/><!-- dragon scale mail -->
+		<item id="2479" chance="7000"/><!-- strange helmet -->
+		<item id="2528" chance="7000"/><!-- tower shield -->
+		<item id="7402" chance="7000"/><!-- dragon slayer -->
+		<item id="2396" chance="7000"/><!-- ice rapier -->
+	</loot>
+</monster>

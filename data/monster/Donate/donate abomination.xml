@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Donate Abomination" nameDescription="a donate abomination" race="venom" experience="3800" speed="230">
+	<health now="8200" max="8200" />
+	<look type="357" corpse="12623" />
+	<targetchange interval="4000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-420" />
+		<attack name="fire" interval="2000" chance="10" length="4" spread="3" min="-310" max="-630">
+			<attribute key="areaEffect" value="explosion" />
+		</attack>
+		<attack name="draken abomination curse" interval="2000" range="5" chance="10" />
+		<attack name="death" interval="2000" chance="15" length="4" spread="0" min="-170" max="-370">
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="drunk" interval="2000" chance="15" range="7" radius="4" target="0" duration="9000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+		<attack name="physical" interval="2000" chance="10" range="7" radius="3" target="0">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30">
+		<defense name="healing" interval="2000" chance="15" min="650" max="700">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="-5" />
+		<element energyPercent="-5" />
+		<element icePercent="5" />
+	</elements>
+	<immunities>
+		<immunity fire="1" />
+		<immunity earth="1" />
+		<immunity death="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Death Blob" interval="2000" chance="10" max="2" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ugggh!" />
+		<voice sentence="Gll" />
+	</voices>
+		<loot>
+		<item id="2152" countmax="50" chance="7000"/><!-- gold coin -->
+		<item id="2520" chance="8000"/><!-- demon shield -->
+		<item id="2462" chance="9000"/><!-- devil helmet -->
+		<item id="2387" chance="10000"/><!-- double axe -->
+		<item id="2432" chance="11000"/><!-- fire axe -->
+		<item id="2795" countmax="6" chance="12500"/><!-- fire mushroom -->
+		<item id="2418" chance="1650"/><!-- golden sickle -->
+		<item id="7590" chance="10000"/><!-- great mana potion -->
+		<item id="2396" chance="8000"/><!-- ice rapier -->
+		<item id="1987" chance="100000"><!-- bag -->
+			
+				<item id="2472" chance="8000"/><!-- magic plate armor -->
+				<item id="2514" chance="9000"/><!-- mastermind shield -->
+				<item id="2176" chance="3000"/><!-- orb -->
+				<item id="2152" countmax="3" chance="23750"/><!-- platinum coin -->
+				<item id="1982" chance="1000"/><!-- purple tome -->
+				<item id="2214" chance="900"/><!-- ring of healing -->
+				<item id="2165" chance="1500"/><!-- stealth ring -->
+				<item id="2151" chance="3300"/><!-- talon -->
+				<item id="8473" chance="12500"/><!-- ultimate health potion -->
+				<item id="8473" chance="12500"/><!-- ultimate health potion -->
+				<item id="8473" chance="12500"/><!-- ultimate health potion -->
+				<item id="2171" chance="1200"/><!-- platinum amulet -->
+				<item id="2164" chance="800"/><!-- might ring -->
+				<item id="7382" chance="9000"/><!-- demonrage sword -->
+				<item id="7393" chance="50"/><!-- demon trophy -->
+			
+		</item>
+	</loot>
+</monster>

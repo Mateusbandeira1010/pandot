@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Task Man" script="task man.lua" walkinterval="0" floorchange="0">
+	<health now="150" max="150"/>
+	<health now="200" max="200"/>
+    <look type="144" head="97" body="97" legs="94" feet="97" addons="3"/>
+	<parameters>
+    <parameter key="message_greet" value="Olá |PLAYERNAME|. Eu posso recompensa-lo por terminar tasks, basta dizer o nome de alguma! Para saber o nome das tasks e seu progresso em cada uma, diga !task. Para ver quais monstros contam para cada task e os prêmios delas, consulte nosso site na página Task System." />
+    </parameters>
+</npc>

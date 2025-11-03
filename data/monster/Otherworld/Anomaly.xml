@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Anomaly" nameDescription="a anomaly" race="energy" experience="50000" speed="400">
+    <health now="290000" max="290000"/>
+    <look type="876" head="19" body="98" legs="19" feet="79" addons="1" corpse="26220"/>
+    <targetchange interval="2000" chance="25"/>
+    
+    <flags>
+        <flag rewardboss="1"/>
+        <!--<flag preyable="0" />-->
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="90"/>
+        <flag hidehealth="0"/>
+        <flag runonhealth="0"/>
+        <flag canwalkonenergy="1"/>
+        <flag canwalkonfire="1"/>
+        <flag canwalkonpoison="1"/>
+    </flags>
+    
+    <attacks>
+        <attack name="melee" interval="2000" min="-300" max="-1400"/>
+        <attack name="death" interval="2000" chance="25" radius="4" target="1" min="-300" max="-600">
+            <attribute key="areaEffect" value="mortarea"/>
+            <attribute key="shootEffect" value="suddendeath"/>
+        </attack>
+        <!-- Removed "anomaly wave" attack reference -->
+        <attack name="physical" interval="2000" chance="25" length="9" spread="0" min="-600" max="-1000">
+            <attribute key="areaEffect" value="explosion"/>
+        </attack>
+        <attack name="lifedrain" interval="2000" chance="25" length="9" spread="0" min="-300" max="-600">
+            <attribute key="areaEffect" value="redshimmer"/>
+        </attack>
+    </attacks>
+    
+    <defenses armor="100" defense="100">
+        <defense name="healing" interval="2000" chance="30" min="150" max="400">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+    
+    <elements>
+        <element holyPercent="-20"/>
+        <element deathPercent="0"/>
+        <element icePercent="0"/>
+        <element firePercent="-20"/>
+        <element earthPercent="20"/>
+        <element energyPercent="-20"/>
+        <element physicalPercent="-20"/>
+    </elements>
+    
+    <immunities>
+        <immunity holy="0"/>
+        <immunity death="0"/>
+        <immunity ice="0"/>
+        <immunity fire="0"/>
+        <immunity earth="0"/>
+        <immunity energy="0"/>
+        <immunity physical="0"/>
+        <immunity lifedrain="1"/>
+        <immunity drown="1"/>
+        <immunity paralyze="1"/>
+        <immunity drunk="1"/>
+        <immunity invisible="1"/>
+        <immunity outfit="1"/>
+    </immunities>
+    
+    <voices interval="2000" chance="20">
+        <voice sentence="Brzlll! Brzzzl!"/>
+    </voices>
+</monster>

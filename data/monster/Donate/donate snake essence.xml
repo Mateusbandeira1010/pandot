@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Donate Snake Essence" nameDescription="a donate snake essence" race="venom" experience="20000" speed="920" manaCost="500">
+    <health now="8200" max="8200"/>
+    <look type="356" corpse="6068"/>
+    <targetchange interval="5000" chance="12"/>
+    <strategy attack="100" defense="0"/>
+    
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="1"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="0"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="90"/>
+        <flag runonhealth="0"/>
+    </flags>
+
+    <attacks>
+        <attack name="melee" interval="1000" skill="130" attack="146"/>
+        <attack name="poison" interval="1000" chance="12" range="1" radius="1" target="1" min="-650" max="-1305">
+            <attribute key="areaEffect" value="poison"/>
+        </attack>
+        <attack name="fire" interval="1000" chance="34" range="7" radius="7" target="1" min="-600" max="-950">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="firearea"/>
+        </attack>
+        <attack name="lifedrain" interval="1000" chance="13" radius="8" target="0" min="-600" max="-1200">
+            <attribute key="areaEffect" value="bluebubble"/>
+        </attack>
+        <attack name="fire" interval="1000" chance="10" length="7" spread="0" min="-650" max="-1000">
+            <attribute key="areaEffect" value="explosion"/>
+        </attack>
+        <attack name="death" interval="1000" chance="12" target="1" radius="4" min="-500" max="-1500">
+            <attribute key="areaEffect" value="mortarea"/>
+            <attribute key="shootEffect" value="suddendeath"/>
+        </attack>
+    </attacks>
+
+    <defenses armor="16" defense="19"/>
+
+    <elements>
+        <element physicalPercent="1"/>
+        <element holyPercent="1"/>
+        <element deathPercent="10"/>
+        <element firePercent="-1"/>
+        <element energyPercent="-1"/>
+        <element icePercent="15"/>
+        <element earthPercent="1"/>
+    </elements>
+
+    <immunities>
+        <immunity invisible="1"/>
+    </immunities>
+
+    <voices interval="5000" chance="10">
+        <voice sentence="Zrp zrp!"/>
+    </voices>
+
+    <loot>
+        <item name="gold coin" countmax="100" chance="34000"/>
+        <item name="gold coin" countmax="100" chance="34000"/>
+        <item name="gold coin" countmax="46" chance="20000"/>
+        <item name="platinum coin" countmax="3" chance="48000"/>
+        <item name="life crystal" chance="570"/>
+        <item name="boots of haste" chance="7000"/>
+        <item name="stone skin amulet" chance="2000"/>
+        <item name="ring of healing" chance="1190"/>
+        <item name="warrior helmet" chance="7000"/>
+        <item name="knight armor" chance="7000"/>
+        <item name="royal helmet" chance="7000"/>
+        <item name="medusa shield" chance="7000"/>
+        <item name="ham" countmax="4" chance="60000"/>
+        <item name="hydra egg" chance="930"/>
+        <item name="strong mana potion" chance="380"/>
+        <item name="cucumber" chance="4780"/>
+    </loot>
+</monster>

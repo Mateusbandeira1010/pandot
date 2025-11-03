@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Donate Sea Serpent" nameDescription="a donate sea serpent" race="blood" experience="2300" speed="658" manacost="390">
+    <health now="3200" max="3200"/>
+    <look type="275" corpse="8307"/>
+    <targetchange interval="2000" chance="50"/>
+    <strategy attack="100" defense="0"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag runonhealth="300"/>
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="40" attack="100"/>
+        <attack name="earth" interval="1000" chance="8" length="9" spread="3" min="-60" max="-275">
+            <attribute key="areaEffect" value="bigplants"/>
+        </attack>
+        <attack name="ice" interval="1000" chance="10" length="9" spread="3" min="-120" max="-300">
+            <attribute key="areaEffect" value="icearea"/>
+        </attack>
+        <attack name="drown" interval="1000" chance="11" radius="4" target ="1" min ="-15" max="-20">
+            <attribute key="areaEffect" value="bluebubble"/>
+        </attack>
+    </attacks>
+    <defenses armor="16" defense="25">
+        <defense name="healing" interval="1000" chance="25" min="50" max="150">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+    <immunities>
+        <immunity ice="1"/>
+        <immunity paralyze="1"/>
+        <immunity invisible="1"/>
+        <immunity drown="1"/>
+    </immunities>
+    <voices interval="3000" chance="20">
+        <voice sentence="CHHHRRRR"/>
+        <voice sentence="HISSSS"/>
+    </voices>
+    <elements>
+        <element firePercent="20"/>
+        <element energyPercent="-15"/>
+        <element physicalPercent="-15"/>
+        <element deathPercent="-15"/>
+    </elements>
+    <loot>
+        <item id="2152" countmax="50" chance="23000"/><!-- gold coin -->
+        <item id="2672" countmax="5" chance="11500"/><!-- dragon ham -->
+        <item id="2547" countmax="6" chance="4100"/><!-- power bolt -->
+        <item id="1976" chance="9500"/><!-- gemmed book -->
+        <item id="7441" chance="5500"/><!-- ice cube -->
+        <item id="2167" chance="5500"/><!-- energy ring -->
+        <item id="2033" chance="3000"/><!-- golden mug -->
+        <item id="7290" chance="500"/><!-- shard -->
+        <item id="2177" chance="400"/><!-- life crystal -->
+        <item id="2492" chance="7000"/><!-- dragon scale mail -->
+        <item id="2479" chance="7000"/><!-- strange helmet -->
+        <item id="2528" chance="7000"/><!-- tower shield -->
+        <item id="7402" chance="7000"/><!-- dragon slayer -->
+        <item id="2396" chance="7000"/><!-- ice rapier -->
+    </loot>
+</monster>

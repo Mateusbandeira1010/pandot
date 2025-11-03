@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Donate Grimeleech" nameDescription="a donate grimeleech" race="undead" experience="10000" speed="340">
+	<health now="9500" max="9500"/>
+	<look type="855" corpse="25436"/>
+  	<targetchange interval="3000" chance="20"/>
+  	<flags>
+    	<flag summonable="0"/>
+    	<flag attackable="1"/>
+    	<flag hostile="1"/>
+    	<flag illusionable="1"/>
+   		<flag convinceable="0"/>
+    	<flag pushable="0"/>
+    	<flag canpushitems="1"/>
+    	<flag canpushcreatures="1"/>
+    	<flag targetdistance="1"/>
+    	<flag staticattack="90"/>
+    	<flag runonhealth="0"/>
+  	</flags>
+  	<attacks>
+    		<attack name="melee" interval="2000" skill="70" attack="80"/>
+    		<attack name="melee" interval="2000" chance="2" skill="153" attack="100"/>
+    		<attack name="physical" interval="2000" chance="14" range="7" target="1" min="100" max="-565">
+      			<attribute key="shootEffect" value="death"/>
+      			<attribute key="areaEffect" value="mortarea"/>
+    		</attack>
+    		<attack name="death" interval="2000" chance="12" length="8" spread="0" min="-150" max="-220">
+      			<attribute key="areaEffect" value="redspark"/>
+    		</attack>
+    		<attack name="death" interval="2000" chance="13" radius="4" target="0" min="-225" max="-375">
+      			<attribute key="areaEffect" value="redspark"/>
+    		</attack>
+    		<attack name="physical" interval="2000" chance="9" length="8" spread="3" min="0" max="-300">
+      			<attribute key="areaEffect" value="explosionarea"/>
+    		</attack>
+  	</attacks>
+  	<defenses armor="30" defense="30">
+    		<defense name="healing" interval="2000" chance="16" min="130" max="205">
+      			<attribute key="areaEffect" value="redshimmer"/>
+    		</defense>
+    		<defense name="effect" interval="2000" chance="9">
+      			<attribute key="areaEffect" value="greenshimmer"/>
+    		</defense>
+    		<defense name="effect" interval="2000" chance="10">
+      			<attribute key="areaEffect" value="redspark"/>
+    		</defense>
+    		<defense name="speed" interval="2000" chance="12" speedchange="532" duration="4000">
+      			<attribute key="areaEffect" value="redshimmer"/>
+    		</defense>
+  	</defenses>
+  	<elements>
+    		<element energyPercent="-10"/>
+    		<element earthPercent="40"/>
+    		<element physicalPercent="20"/>
+    		<element icePercent="65"/>
+    		<element holyPercent="-10"/>
+    		<element deathPercent="80"/>
+    		<element firePercent="-10"/>
+  	</elements>
+  	<immunities>
+    		<immunity lifedrain="1"/>
+    		<immunity paralyze="1"/>
+    		<immunity invisible="1"/>
+  	</immunities>
+	<voices interval="2000" chance="5">
+		<voice sentence="Death... Taste!" yell="1"/>
+	</voices>
+<loot>
+    <item id="2148" countmax="100" chance="100000"/> <!-- Gold Coin -->
+    <item id="2148" countmax="25" chance="100000"/>
+    <item id="2498" chance="8000"/> <!-- Royal Helmet -->
+    <item id="2195" chance="8000"/> <!-- Boots of Haste -->
+    <item id="2475" chance="1000"/> <!-- Warrior Helmet -->
+    <item id="3976" countmax="10" chance="50000"/> <!-- Worms -->
+    <item id="1987" chance="100000">
+        <item id="2214" chance="1200"/> <!-- Ring of Healing -->
+        <item id="2671" countmax="3" chance="65000"/> <!-- Ham -->
+        <item id="2666" countmax="4" chance="90000"/> <!-- Meat -->
+        <item id="2146" countmax="2" chance="5000"/> <!-- Small Sapphire -->
+        <item id="2177" chance="1800"/> <!-- Life Crystal -->
+        <item id="2476" chance="5000"/> <!-- Knight Armor -->
+        <item id="4850" chance="1200"/> <!-- Hydra Egg -->
+        <item id="2149" countmax="3" chance="4000"/> <!-- Small Emerald -->
+        <item id="2536" chance="555"/> <!-- Medusa Shield -->
+        <item id="2168" chance="2500"/> <!-- Life Ring -->
+    </item>
+  </loot>
+</monster>

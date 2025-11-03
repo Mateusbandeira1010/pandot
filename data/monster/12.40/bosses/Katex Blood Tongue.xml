@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Katex Blood Tongue" nameDescription="a katex blood tongue" race="blood" experience="10000" speed="500">
+	<health now="10000" max="10000" />	
+	<look type="1300" head="18" body="94" legs="18" feet="18" corpse="36846" />
+	<targetchange interval="2000" chance="20" />
+	<targetstrategies nearest="70" health="10" damage="10" random="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag staticattack="98" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="1" />
+		<flag canwalkonfire="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="112" attack="85"/>
+		<attack name="fire" interval="2000" chance="20" range="7" target="1" min="-510" max="-1395">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="7" target="1" radius="4" min="-310" max="-995">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="20" radius="5" min="-110" max="-495">
+			<attribute key="areaEffect" value="yellowspark"/>
+		</attack>
+		<attack name="firecondition" interval="2000" chance="15" radius="5" min="-1100" max="-1100">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="15" length="9" spread="4" min="-710" max="-895">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="15" length="9" spread="0" min="-710" max="-1195">
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+	</attacks>
+	<defenses armor="55" defense="65">
+		<defense name="healing" interval="3000" chance="25" min="1000" max="2700">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="speed" interval="2000" chance="15" speedchange="520" duration="5000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="50" />
+		<element earthPercent="-10" />
+		<element energyPercent="50" />
+		<element deathPercent="80" />
+		<element physicalPercent="50" />
+		<element holyPercent="80" />
+		<element icePercent="50" />
+	</elements>
+	<immunities>
+		<immunity paralyze="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="50000" chance="30">
+		<voice sentence="May the embrace of darkness kill you!" />
+	</voices>
+	<loot>
+		<item name="Crystal Coin" countmax="5" chance="60000" />
+		<item name="gold coin" countmax="100" chance="60000" />				
+		<item name="Giant Sword" chance="5000" />
+		<item id="2472" chance="8000"/><!-- magic plate armor -->
+		<item id="2514" chance="9000"/><!-- mastermind shield -->
+		<item id="2528" chance="7000"/><!-- tower shield -->
+		<item id="7402" chance="7000"/><!-- dragon slayer -->
+	</loot>
+</monster>

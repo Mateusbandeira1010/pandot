@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Donate Cobra Assassin" nameDescription="a donate cobra assassin" race="blood" experience="7560" speed="280">
+	<health now="8200" max="8200"/>
+	<look type="1217" head="2" body="2" legs="77" feet="1" addons="1" corpse="34203"/>
+	<targetchange interval="4000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-450"/>
+		<attack name="energy wave" interval="2000" chance="10" min="-300" max="-380"/>
+		<attack name="physical" interval="2000" chance="15" radius="4" min="-280" max="-400">
+			<attribute key="areaEffect" value="explosion"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="12" length="5" spread="0" min="-250" max="-400">
+			<attribute key="areaEffect" value="yellowspark"/>
+		</attack>
+	</attacks>
+	<defenses armor="81" defense="81"/>
+	<elements>
+		<element physicalPercent="80"/>
+	</elements>
+	<immunities>
+		<immunity earth="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hey, maybe you want to strike a deal... no?"/>
+		<voice sentence="Stand and deliver! Your money... AND your life actually!"/>
+		<voice sentence="You will not leave this place breathing!"/>
+	</voices>
+    <loot>
+        <item id="2152" countmax="50" chance="7000"/><!-- gold coin -->
+        <item id="2520" chance="8000"/><!-- demon shield -->
+        <item id="2462" chance="9000"/><!-- devil helmet -->
+        <item id="2387" chance="10000"/><!-- double axe -->
+        <item id="2432" chance="11000"/><!-- fire axe -->
+        <item id="2795" countmax="6" chance="12500"/><!-- fire mushroom -->
+        <item id="2418" chance="1650"/><!-- golden sickle -->
+        <item id="7590" chance="10000"/><!-- great mana potion -->
+        <item id="2396" chance="8000"/><!-- ice rapier -->
+        <item id="1987" chance="100000"><!-- bag -->
+            <item id="2472" chance="8000"/><!-- magic plate armor -->
+            <item id="2514" chance="9000"/><!-- mastermind shield -->
+            <item id="2176" chance="3000"/><!-- orb -->
+            <item id="2152" countmax="3" chance="23750"/><!-- platinum coin -->
+            <item id="1982" chance="1000"/><!-- purple tome -->
+            <item id="2214" chance="900"/><!-- ring of healing -->
+            <item id="2165" chance="1500"/><!-- stealth ring -->
+            <item id="2151" chance="3300"/><!-- talon -->
+            <item id="8473" chance="12500"/><!-- ultimate health potion -->
+            <item id="8473" chance="12500"/><!-- ultimate health potion -->
+            <item id="8473" chance="12500"/><!-- ultimate health potion -->
+            <item id="2171" chance="1200"/><!-- platinum amulet -->
+            <item id="2164" chance="800"/><!-- might ring -->
+            <item id="7382" chance="9000"/><!-- demonrage sword -->
+            <item id="7393" chance="50"/><!-- demon trophy -->
+        </item>
+    </loot>
+</monster>

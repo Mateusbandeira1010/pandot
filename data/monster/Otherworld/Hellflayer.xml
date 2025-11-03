@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Hellflayer" nameDescription="a hellflayer" race="blood" experience="4375" speed="330">
+    <health now="1900000" max="1900000"/>
+    <look type="856" corpse="0"/>
+    <targetchange interval="4000" chance="10"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="1"/>
+        <flag hostile="1"/>
+        <flag illusionable="1"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="1"/>
+        <flag canpushcreatures="1"/>
+        <flag targetdistance="1"/>
+        <flag staticattack="90"/>
+        <flag runonhealth="0"/>
+    </flags>
+	<script> 
+      <event name="RewardChestDeath"/>
+      <event name="RewardChestMonster"/>
+</script>
+    <attacks>
+        <attack name="melee" interval="2000" min="200" max="-869" fire="6"/>
+        <attack name="fire" interval="2000" chance="15" range="7" min="-900" max="-1200">
+            <attribute key="shootEffect" value="poison"/>
+        </attack>
+        <attack name="death" interval="2000" chance="20" radius="4" target="1" min="-900" max="-1200">
+            <attribute key="shootEffect" value="suddendeath"/>
+            <attribute key="areaEffect" value="mortarea"/>
+        </attack>
+        <attack name="lifedrain" interval="2000" chance="10" length="8" spread="0" min="-50" max="-200">
+            <attribute key="areaEffect" value="purpleenergy"/>
+        </attack>
+        <attack name="fire" interval="2000" chance="10" radius="1" target="1" min="-300" max="-550">
+            <attribute key="shootEffect" value="fire"/>
+            <attribute key="areaEffect" value="fireattack"/>
+        </attack>
+    </attacks>
+    <defenses armor="20" defense="20">
+        <defense name="healing" interval="2000" chance="10" min="80" max="95">
+            <attribute key="areaEffect" value="blueshimmer"/>
+        </defense>
+    </defenses>
+    <elements>
+        <element firePercent="-10"/>
+    </elements>
+    <immunities>
+        <immunity death="1"/>
+        <immunity earth="1"/>
+        <immunity drown="1"/>
+        <immunity paralyze="1"/>
+        <immunity invisible="1"/>
+    </immunities>
+    <voices interval="3000" chance="50">
+        <voice sentence="You should consider bargaining for your life!"/>
+        <voice sentence="Your tainted soul belongs to us anyway!"/>
+    </voices>
+</monster>

@@ -1,0 +1,8 @@
+<npc name="Viiajante" script="volta.lua" walkinterval="0" floorchange="0" access="5" level="1" maglevel="1">
+<health now="150" max="150"/>
+<look type="96" head="114" body="119" legs="114" feet="114" corpse="2212"/>
+<parameters>
+<parameter key="message_greet" value="Ola |PLAYERNAME|. ! Para Volta Diga Donate {donate} Para Volta Diga  Donate? Caso seja pro templo diga !fly." />
+<parameter key="message_decline" value="Vai custar |TOTALCOST| gold coins. Vai viajar?!" />
+</parameters>
+</npc>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Head Braindeath" nameDescription="a head braindeath" race="undead" experience="895" speed="270" manacost="0">
+	<health now="120225" max="120225"/>
+	<look type="256" corpse="0"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="5"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<script> 
+      <event name="RewardChestDeath"/>
+      <event name="RewardChestMonster"/>
+</script>
+	<attacks>
+		<attack name="melee" interval="2000" skill="60" attack="60"/>
+		<attack name="energy" interval="2000" chance="25" range="7" min="-945" max="-1550">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="7" min="-1160" max="-1580">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="20" range="7" min="-1170" max="-1290">
+			<attribute key="shootEffect" value="suddendeath"/>
+			<attribute key="areaEffect" value="mortarea"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="25" range="7" min="-600" max="-1170">
+			<attribute key="shootEffect" value="poison"/>
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="15" range="7" min="-875" max="-905">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="30" range="7" min="-800" max="-940">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="10" range="7" speedchange="-600" duration="20000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="13" defense="26">
+		<defense name="healing" interval="2000" chance="30" min="0" max="1">
+			<attribute key="areaEffect" value="energy"/>
+		</defense>
+	</defenses>
+	  <elements>
+  <element icePercent="13"/>
+  <element physicalPercent="9"/>
+  <element holyPercent="-10"/>
+  <element firePercent="-10"/>
+  </elements>
+	<immunities>
+		<immunity earth="1"/>
+		<immunity death="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="Vampire" interval="2000" chance="10"/>
+	</summons>
+</monster>

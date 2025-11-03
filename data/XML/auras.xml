@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<auras>
+<aura id="1" clientid="1700" name="Fire Essence" speed="20" />
+<aura id="2" clientid="1701" name="Electric Shock" speed="20" />
+<aura id="3" clientid="1702" name="Star Shine" speed="20" />
+<aura id="4" clientid="1703" name="Fireflies" speed="20" />
+<aura id="5" clientid="1704" name="Bats" speed="20" />
+
+</auras>

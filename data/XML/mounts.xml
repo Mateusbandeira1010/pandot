@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mounts>
+	<mount id="1" clientid="402" name="Bear Panda" speed="5" premium="no" />
+	<mount id="2" clientid="369" name="Racing Bird" speed="5" premium="no" />
+	<mount id="3" clientid="370" name="War Bear" speed="20" premium="no" />
+	<mount id="4" clientid="371" name="Black Sheep" speed="20" premium="no" />
+	<mount id="5" clientid="372" name="Midnight Panther" speed="20" premium="no" />
+	<mount id="6" clientid="373" name="Draptor" speed="20" premium="no" />
+	<mount id="7" clientid="374" name="Titanica" speed="20" premium="no" />
+	<mount id="8" clientid="375" name="Tin Lizzard" speed="20" premium="no" />
+	<mount id="9" clientid="376" name="Blazebringer" speed="20" premium="no" />
+	<mount id="10" clientid="377" name="Rapid Boar" speed="20" premium="no" />
+	<mount id="11" clientid="1727" name="Iglan Celestial Mount" speed="20" premium="no" />
+	<mount id="12" clientid="1730" name="Iglan Zargon Mount" speed="20" premium="no" />
+	<mount id="13" clientid="1747" name="Iglan Zargon Mount" speed="20" premium="no" />
+	<mount id="14" clientid="1793" name="Iglan Zargon Mount" speed="20" premium="no" />
+	<mount id="15" clientid="1750" name="Iglan Zargon Mount" speed="20" premium="no" />
+	<mount id="16" clientid="1728" name="Iglan Zargon Mount" speed="20" premium="no" />
+	<mount id="17" clientid="1729" name="Stone Rhino" speed="20" premium="no" />
+	<mount id="18" clientid="1822" name="Scorpion King" speed="20" premium="no" />
+</mounts>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Brain Squid" nameDescription="a brain squid" race="undead" experience="17672" speed="430">
+	<health now="18000" max="18000"/>
+	<look type="1765" head="97" body="18" legs="61" feet="0" corpse="6065"/>
+	<targetchange interval="5000" chance="8"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="-100" max="-700"/>
+		<attack name="energy" interval="2000" chance="15" range="7" min="-700" max="-1000">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="energy" interval="2000" chance="13" radius="3" min="-600" max="-905">
+			<attribute key="areaEffect" value="energyarea"/>
+		</attack>
+		<attack name="holy" interval="2000" chance="13" radius="3" min="-800" max="-1005">
+		<attribute key="areaEffect" value="yellowspark"/>
+		</attack>		
+	</attacks>
+	<defenses armor="82" defense="40"/>
+	<elements>
+		<element icePercent="50"/>
+		<element earthPercent="30"/>
+		<element holyPercent="70"/>
+		<element firePercent="50"/>
+		<element energyPercent="90"/>
+		<element deathPercent="50"/>
+	</elements>
+	<immunities>
+		<immunity invisible="1"/>
+  </immunities>
+</monster>
